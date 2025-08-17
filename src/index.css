@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-cinzel: 'Cinzel Decorative', serif;
+    --background-image-bank: url('/background.jpeg')
+}
+
+@layer base {
+    body {
+        @apply font-cinzel;
+        @apply bg-bank bg-cover bg-center bg-no-repeat;
+    }
+}
+
