@@ -1,10 +1,11 @@
 import {useState} from "react";
 import {fetchQuotes} from "../features/api/quoteAction.ts";
 import {deposit, withdraw} from "../features/account/balanceSlice.ts";
-import {useAppDispatch} from "../app/hooks.ts";
+import {useAppDispatch, useAppSelector} from "../app/hooks.ts";
 
 const Operation = () => {
     const [sum, setSum] = useState(0);
+    const quote = useAppSelector(state => state.quote);
     const dispatch = useAppDispatch();
 
     return (
@@ -32,6 +33,7 @@ const Operation = () => {
                 >Get Quote
                 </button>
             </div>
+            <h3 className={"text-white text-5xl text-center"}>{quote}</h3>
         </>
     );
 };
